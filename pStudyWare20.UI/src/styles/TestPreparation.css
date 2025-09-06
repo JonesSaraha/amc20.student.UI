@@ -1,7 +1,7 @@
 /* TestPreparation Component Styles */
-
 .test-preparation-container {
-  min-height: 100vh;
+  /* min-height: 100vh;  ❌ remove this line */
+  padding-bottom: 40px; /* ✅ gives some breathing space */
 }
 
 /* Image styling */
@@ -54,4 +54,4 @@
   .test-preparation-container .MuiBox-root {
     margin-bottom: 20px;
   }
-} 
+}
