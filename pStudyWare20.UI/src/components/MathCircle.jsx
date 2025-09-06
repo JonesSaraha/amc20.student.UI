@@ -174,44 +174,48 @@ const MathCircle = () => {
         <Container maxWidth="lg">
           <Grid container spacing={4} alignItems="center">
             <Grid item xs={12} md={5}>
-              <Box className="img-part position-relative">
-                <Box
-                  component="img"
-                  src={aboutAmcImg}
-                  alt="About Image"
-                  sx={{
-                    width: "100%",
-                    height: "auto",
-                    maxHeight: "400px",
-                    objectFit: "cover",
-                    borderRadius: "10px",
-                    boxShadow: "0 4px 20px rgba(0,0,0,0.1)",
-                  }}
-                />
-                <Box
-                  className="about-experience text-center"
-                  sx={{
-                    position: "absolute",
-                    bottom: "-20px",
-                    right: "-20px",
-                    backgroundColor: theme.palette.primary.main,
-                    color: "white",
-                    padding: "20px",
-                    borderRadius: "50%",
-                    width: "100px",
-                    height: "100px",
-                    display: "flex",
-                    flexDirection: "column",
-                    justifyContent: "center",
-                    alignItems: "center",
-                  }}
-                >
-                  <Typography variant="h4" sx={{ fontWeight: 700 }}>
-                    1000+
-                  </Typography>
-                  <Typography variant="body2">Students</Typography>
-                </Box>
-              </Box>
+              <Box className="img-part" sx={{ position: "relative", overflow: "visible", display: "inline-block" }}>
+  <Box
+    component="img"
+    src={aboutAmcImg}
+    alt="About Image"
+    sx={{
+      height: "600px",
+      maxHeight: "600px",
+      objectFit: "cover",
+      borderRadius: "0px",
+      boxShadow: "0 4px 20px rgba(0,0,0,0.1)",
+      display: "block",
+    }}
+  />
+
+  {/* Small stats box */}
+  <Box
+    
+    sx={{
+      position: "absolute",    // ✅ this makes it float
+      bottom: "-70px",         // ✅ push outside image
+      right: "-50px",
+      backgroundColor: "white !important",
+      color: "black",
+      padding: "20px",
+      borderRadius: "10%",
+      width: "160px",
+      height: "160px",
+      display: "flex",
+      flexDirection: "column",
+      justifyContent: "center",
+      alignItems: "center",
+      boxShadow: "0 4px 20px rgba(0,0,0,0.1)",
+    }}
+  >
+    <Typography variant="h4" sx={{ fontWeight: 700 }}>
+      1000+
+    </Typography>
+    <Typography variant="body2">Students</Typography>
+  </Box>
+</Box>
+
             </Grid>
             <Grid item xs={12} md={7}>
               <Box className="sec-title mb-20">
